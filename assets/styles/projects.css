@@ -1,0 +1,112 @@
+/* PROJECTS */
+#section4{
+    margin-bottom: 100px;
+    z-index: 1;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.4s, transform 1s;
+}
+.works{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+    gap: 20px;
+    z-index: 1;
+}
+.work-list {
+    position: relative;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.work-card {
+    width: 60%;
+    background: linear-gradient(135deg, #37246d 48%, #1b1233 100%);
+    border-radius: 20px;                
+    box-shadow: 0 6px 32px rgba(0,0,0,0.18);
+    border: none;                      
+    padding: 32px 24px;                
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    transition: transform 0.3s ease;
+    border: solid 2px #d3c4fb;
+}
+
+.works h2 {
+    width: 100%;
+    text-align: center;
+    font-family: 'poppins-semibold';
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.work-card:hover {
+    transform: translateY(-8px) scale(1.02); 
+    box-shadow: 0 8px 32px rgba(21, 21, 21, 0.18); 
+}
+.work-card h3 {
+    font-family: 'poppins-semibold';
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+    text-transform: uppercase;          
+}
+.work-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;           
+    margin-bottom: 10px;
+    border: 2px solid #e0e0e0;     
+    background-color: #2f2f2f;  
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    object-fit: contain;               
+}
+.work-card p {
+    font-family: 'poppins';
+    font-size: 1.2rem;
+    color: #e0e0e0;
+    text-align: start;
+    word-spacing: 1px;
+    margin-bottom: 0;
+    line-height: 1.6;
+    padding: 0 20px;  
+}
+.work-card a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+@media (max-width: 900px) {
+    .work-card {
+        width: 100%;
+        max-width: 400px;
+        padding: 24px 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 30px 4vw;
+    }
+    .hero-intro h1 {
+        font-size: 2rem;
+    }
+    .works h2{
+        font-size: 1.5rem;
+    }
+    .work-card {
+        width: 100%;
+        min-width: unset;
+        max-width: 100%;
+        padding: 16px 6px;
+    }
+}
